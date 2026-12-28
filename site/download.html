@@ -42,11 +42,14 @@
     </section>
 
     <!-- 3-PLATFORM DOWNLOAD / BUY GRID -->
-    <section class="section" style="padding-top: 32px;">
+    <section class="section parallax-section" style="padding-top: 48px;">
+      <div class="parallax-bg" aria-hidden="true">
+        <span class="parallax-watermark">01</span>
+      </div>
       <div class="container">
-        <div class="cards-3">
+        <div class="cards-3 parallax-layer" data-parallax-depth="fast">
           <!-- MACOS (LIVE TODAY) -->
-          <div id="macos" class="card platform-card">
+          <div id="macos" class="card platform-card reveal-item" style="--reveal-delay: 0ms;">
             <div class="platform-top">
               <span class="status-pill pill-live">Available Now • Free v0.1.0 Beta</span>
               <h3>AdShush for macOS</h3>
@@ -72,7 +75,7 @@
           </div>
 
           <!-- WINDOWS (GREYED OUT / COMING SOON) -->
-          <div id="windows" class="card platform-card platform-card-muted">
+          <div id="windows" class="card platform-card platform-card-muted reveal-item" style="--reveal-delay: 110ms;">
             <div class="platform-top">
               <span class="status-pill pill-soon">Coming Soon • Windows 10 / 11</span>
               <h3>AdShush for Windows</h3>
@@ -95,7 +98,7 @@
           </div>
 
           <!-- TV HARDWARE (BUY COMING SOON) -->
-          <div id="tv-hardware" class="card platform-card platform-card-goal">
+          <div id="tv-hardware" class="card platform-card platform-card-goal reveal-item" style="--reveal-delay: 220ms;">
             <div class="platform-top">
               <span class="status-pill pill-goal">Physical Hardware • Buy Coming Soon</span>
               <h3>AdShush TV Inline Box</h3>
@@ -121,12 +124,17 @@
     </section>
 
     <!-- 60-SECOND MACOS INSTALL GUIDE -->
-    <section id="install" class="section section-alt">
+    <section id="install" class="section section-alt parallax-section">
+      <div class="parallax-bg" aria-hidden="true">
+        <span class="parallax-watermark parallax-watermark-left">02</span>
+      </div>
       <div class="container">
-        <div class="eyebrow">macOS 60-Second Quick Start</div>
-        <h2>Install AdShush on your Mac in three steps.</h2>
-        <div class="steps-grid">
-          <div class="step-card">
+        <div class="reveal-header parallax-layer" data-parallax-depth="slow">
+          <div class="eyebrow">macOS 60-Second Quick Start</div>
+          <h2>Install AdShush on your Mac in three steps.</h2>
+        </div>
+        <div class="steps-grid parallax-layer" data-parallax-depth="fast">
+          <div class="step-card reveal-item" style="--reveal-delay: 0ms;">
             <div class="step-num">01</div>
             <h3>Download &amp; Drag to Applications</h3>
             <p>
@@ -158,18 +166,23 @@
     </section>
 
     <!-- LIVE COMMUNITY DOWNLOADS & TRACTION COUNTER -->
-    <section id="downloads" class="section">
+    <section id="downloads" class="section parallax-section">
+      <div class="parallax-bg" aria-hidden="true">
+        <span class="parallax-watermark">03</span>
+      </div>
       <div class="container">
-        <div class="eyebrow">Live Community Traction (Road to TV Hardware)</div>
-        <h2>Verified Downloads &amp; Beta Adoption</h2>
-        <p class="section-lead" style="margin-bottom: 10px;">
-          Every desktop download helps validate our on-device commercial detector before we launch hardware crowdfunding
-          for the mass-manufactured TV unit. Counts below are fetched live from the GitHub Releases API for
-          <code>whs2k/adshush</code>.
-        </p>
-        <p class="meta-note" id="last-updated" style="margin-bottom: 22px;">Fetching live stats from GitHub API...</p>
+        <div class="reveal-header parallax-layer" data-parallax-depth="slow">
+          <div class="eyebrow">Live Community Traction (Road to TV Hardware)</div>
+          <h2>Verified Downloads &amp; Beta Adoption</h2>
+          <p class="section-lead" style="margin-bottom: 10px;">
+            Every desktop download helps validate our on-device commercial detector before we launch hardware crowdfunding
+            for the mass-manufactured TV unit. Counts below are fetched live from the GitHub Releases API for
+            <code>whs2k/adshush</code>.
+          </p>
+          <p class="meta-note" id="last-updated" style="margin-bottom: 22px;">Fetching live stats from GitHub API...</p>
+        </div>
 
-        <div class="stats-kpi-grid">
+        <div class="stats-kpi-grid reveal-item parallax-layer" data-parallax-depth="fast" style="--reveal-delay: 80ms;">
           <div class="kpi-card">
             <span class="kpi-label">Total Desktop Downloads</span>
             <span class="kpi-number" id="kpi-downloads">—</span>
@@ -293,5 +306,6 @@
       }
     })();
   </script>
+  <script src="scroll-fx.js" defer></script>
 </body>
 </html>

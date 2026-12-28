@@ -42,9 +42,12 @@
     </section>
 
     <!-- HONEST EXPECTATIONS & OFFICIAL SCORECARD -->
-    <section class="section" style="padding-top: 32px;">
+    <section class="section parallax-section" style="padding-top: 48px;">
+      <div class="parallax-bg" aria-hidden="true">
+        <span class="parallax-watermark">01</span>
+      </div>
       <div class="container">
-        <div class="expectations-grid">
+        <div class="expectations-grid reveal-item parallax-layer" data-parallax-depth="slow" style="--reveal-delay: 0ms;">
           <div class="exp-box exp-good">
             <h3>Where AdShush Shines Today (8/8 MVP Gates Passed)</h3>
             <ul>
@@ -235,16 +238,21 @@
     </section>
 
     <!-- HOW ALL THREE PLATFORMS COME TOGETHER -->
-    <section id="under-the-hood" class="section section-alt">
+    <section id="under-the-hood" class="section section-alt parallax-section">
+      <div class="parallax-bg" aria-hidden="true">
+        <span class="parallax-watermark parallax-watermark-left">02</span>
+      </div>
       <div class="container">
-        <div class="eyebrow">How It All Comes Together</div>
-        <h2>One shared on-device engine across Mac, Windows &amp; Living-Room TV Hardware.</h2>
-        <p class="section-lead">
-          Only the thin platform audio input and mute control change per device. The core audio analysis,
-          compact on-device model, and smart mute-timing logic are shared across every screen.
-        </p>
+        <div class="reveal-header parallax-layer" data-parallax-depth="slow">
+          <div class="eyebrow">How It All Comes Together</div>
+          <h2>One shared on-device engine across Mac, Windows &amp; Living-Room TV Hardware.</h2>
+          <p class="section-lead">
+            Only the thin platform audio input and mute control change per device. The core audio analysis,
+            compact on-device model, and smart mute-timing logic are shared across every screen.
+          </p>
+        </div>
 
-        <div class="table-wrap">
+        <div class="table-wrap reveal-item parallax-layer" data-parallax-depth="fast" style="--reveal-delay: 100ms;">
           <table>
             <thead>
               <tr>
@@ -322,5 +330,6 @@
       </span>
     </div>
   </footer>
+  <script src="scroll-fx.js" defer></script>
 </body>
 </html>

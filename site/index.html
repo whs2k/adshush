@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AdShush — Device-Level Commercial Muter for Mac, Windows &amp; Living-Room TVs</title>
-  <meta name="description" content="One on-device audio ML engine to silence loud streaming commercials across Mac today, Windows next, and plug-and-play inline TV hardware for your living room." />
+  <meta name="description" content="One on-device audio engine to silence loud streaming commercials across Mac today, Windows next, and plug-and-play inline TV hardware for your living room." />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
@@ -29,54 +29,70 @@
     </div>
   </header>
 
+  <nav class="chapter-rail" aria-label="Section navigation">
+    <a href="#top" class="is-active" aria-label="Intro" title="Intro"></a>
+    <a href="#lineup" aria-label="One Engine, Three Platforms" title="1. Platforms"></a>
+    <a href="#problem" aria-label="Why AdShush Beats Workarounds" title="2. Comparison"></a>
+    <a href="#solution" aria-label="How It Works" title="3. How It Works"></a>
+  </nav>
+
   <main>
-    <!-- HERO: North-Star Vision + What Exists Today -->
-    <section class="hero">
-      <div class="container hero-center">
-        <div class="kicker">Mac Available Today • Windows Coming Soon • Inline TV Hardware in Development</div>
+    <!-- HERO: Full-viewport opening stage -->
+    <section id="top" class="hero hero-stage">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="parallax-orb"></div>
+        <div class="parallax-orb parallax-orb-teal"></div>
+      </div>
+      <div class="container hero-center parallax-layer" data-parallax-depth="slow">
+        <div class="kicker">Mac Live Today • Windows Next • Inline TV Hardware Coming Soon</div>
         <h1>Turn it on once. Shush loud commercials on every screen.</h1>
         <p class="subtitle">
-          AdShush is building a single, 100% on-device audio engine that automatically mutes streaming commercials
-          at the <strong>device level</strong>—starting with our free <strong>macOS app today</strong>, expanding to
-          <strong>Windows</strong>, and culminating in a plug-and-play <strong>inline TV hardware box</strong> for Apple TV, Roku, and Smart TVs.
+          A single, 100% on-device audio engine that mutes commercials at the <strong>device level</strong>—starting on
+          <strong>macOS today</strong>, expanding to <strong>Windows</strong>, and built for a plug-and-play
+          <strong>inline TV box</strong>.
         </p>
         <div class="cta-row cta-center">
           <a class="btn btn-primary" href="download.html">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Get AdShush (Mac / Windows / TV)
+            Get AdShush
           </a>
           <a class="btn btn-secondary" href="scorecard.html">
-            See How Today’s Model Performs →
+            See Model Scorecard →
           </a>
         </div>
         <p class="meta-note">
-          0.50% False Mute Rate • 97.87% Mute Precision • 0.33s Unmute • 100% On-Device &amp; Private
+          0.50% False Mute Rate • 97.87% Precision • 0.33s Unmute • 100% Private
         </p>
+        <div style="text-align: center;">
+          <a class="scroll-cue" href="#lineup">
+            Scroll to explore <span class="scroll-cue-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
       </div>
     </section>
 
-    <!-- 1. PRODUCT LINEUP: WHAT EXISTS TODAY VS. WHAT WE ARE WORKING TOWARD -->
-    <section id="lineup" class="section section-alt">
+    <!-- 1. PRODUCT LINEUP -->
+    <section id="lineup" class="section section-alt parallax-section home-section">
+      <div class="parallax-bg" aria-hidden="true">
+        <span class="parallax-watermark">01</span>
+      </div>
       <div class="container">
-        <div class="eyebrow">1. One Engine, Three Platforms</div>
-        <h2>What exists today—and what we are building toward.</h2>
-        <p class="section-lead">
-          Unlike browser-specific ad blockers that break every month, every AdShush product runs the exact same
-          lightweight on-device audio engine. Our desktop apps prove and harden detection on real streams today so it
-          drops straight into living-room TV hardware tomorrow.
-        </p>
+        <div class="reveal-header parallax-layer" data-parallax-depth="slow">
+          <div class="eyebrow">1. One Engine, Three Platforms</div>
+          <h2>What exists today—and where we’re headed.</h2>
+          <p class="section-lead">
+            One lightweight, on-device engine—proven on Mac today so it drops straight into Windows and living-room TV hardware next.
+          </p>
+        </div>
 
-        <div class="cards-3">
-          <div class="card platform-card">
+        <div class="cards-3 parallax-layer" data-parallax-depth="fast">
+          <div class="card platform-card reveal-item" style="--reveal-delay: 0ms;">
             <div class="platform-top">
               <span class="status-pill pill-live">Available Today • Free v0.1.0</span>
               <h3>AdShush for Mac</h3>
-              <p>
-                Native macOS 14.2+ menu-bar app using Apple Core Audio Process Taps. Works across Chrome, Safari,
-                Firefox, Arc, and streaming apps with zero virtual audio drivers.
-              </p>
+              <p>Native macOS 14.2+ menu-bar app. Zero virtual audio drivers.</p>
               <ul class="feature-list">
-                <li>Turn on/off once at the Mac level</li>
+                <li>One switch across every browser &amp; app</li>
                 <li>Excludes Zoom, FaceTime &amp; Teams</li>
                 <li>0.09% Apple Silicon CPU overhead</li>
               </ul>
@@ -86,87 +102,86 @@
             </a>
           </div>
 
-          <div class="card platform-card platform-card-muted">
+          <div class="card platform-card platform-card-muted reveal-item" style="--reveal-delay: 110ms;">
             <div class="platform-top">
               <span class="status-pill pill-soon">Coming Soon • Desktop v1.1</span>
               <h3>AdShush for Windows</h3>
-              <p>
-                System-level Windows 10/11 app using native system audio loopback—sharing the identical lightweight
-                on-device engine compiled into a quiet tray utility.
-              </p>
+              <p>System-level Windows 10/11 tray app using native audio loopback.</p>
               <ul class="feature-list">
-                <li>Works across every browser &amp; desktop app</li>
-                <li>No per-site extensions or virtual cables</li>
-                <li>Same 97.9% mute precision &amp; 0.33s unmute</li>
+                <li>Works across every Windows browser</li>
+                <li>No per-site plugins or virtual cables</li>
+                <li>Same 97.9% precision &amp; 0.33s unmute</li>
               </ul>
             </div>
             <span class="btn-disabled" aria-disabled="true">Windows (.exe) — Coming Soon</span>
           </div>
 
-          <div class="card platform-card platform-card-goal">
+          <div class="card platform-card platform-card-goal reveal-item" style="--reveal-delay: 220ms;">
             <div class="platform-top">
               <span class="status-pill pill-goal">Ultimate Goal • Buy Coming Soon</span>
-              <h3>AdShush TV Inline Hardware</h3>
-              <p>
-                A compact pass-through device sitting between your Apple TV, Roku, or Fire TV and your TV/soundbar.
-                Listens locally via HDMI/audio tap and mutes commercials automatically—no cloud, no IR line-of-sight.
-              </p>
+              <h3>AdShush TV Inline Box</h3>
+              <p>Plug-and-play box between your streaming stick and TV/soundbar.</p>
               <ul class="feature-list">
                 <li>Compact embedded-ready audio model</li>
-                <li>Raspberry Pi inline prototype next</li>
-                <li>Crowdfunded PCB &amp; enclosure production</li>
+                <li>Raspberry Pi prototype next</li>
+                <li>No cloud, no IR line-of-sight</li>
               </ul>
             </div>
             <a class="btn btn-secondary btn-full" href="download.html#tv-hardware">
-              TV Hardware Details &amp; Buy Waitlist →
+              TV Hardware Details →
             </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. THE PROBLEM & WHY DEVICE-LEVEL BEATS WORKAROUNDS -->
-    <section id="problem" class="section">
+    <!-- 2. COMPARISON -->
+    <section id="problem" class="section parallax-section home-section">
+      <div class="parallax-bg" aria-hidden="true">
+        <span class="parallax-watermark parallax-watermark-left">02</span>
+        <div class="parallax-orb"></div>
+      </div>
       <div class="container">
-        <div class="eyebrow">2. Why AdShush Beats Existing Workarounds</div>
-        <h2>You shouldn’t need a different plugin for every browser and app.</h2>
-        <p class="section-lead">
-          Streaming services stitch ads directly into the video stream (SSAI) and block extensions. Existing tools either
-          force per-browser setup or rely on fragile infrared remote blasters—none offer a simple device-level audio switch.
-        </p>
+        <div class="reveal-header parallax-layer" data-parallax-depth="slow">
+          <div class="eyebrow">2. Why AdShush Beats Existing Workarounds</div>
+          <h2>One switch—not a plugin for every browser.</h2>
+          <p class="section-lead">
+            Server-side ads defeat browser extensions, and IR blasters rely on line-of-sight. AdShush listens directly to the audio stream.
+          </p>
+        </div>
 
-        <div class="table-wrap">
+        <div class="table-wrap reveal-item parallax-layer" data-parallax-depth="fast" style="--reveal-delay: 120ms;">
           <table>
             <thead>
               <tr>
                 <th>Approach</th>
-                <th>Setup Friction</th>
-                <th>Works on Server-Side Ads &amp; Live Sports?</th>
-                <th>Works on Living-Room TVs?</th>
-                <th>100% On-Device Audio?</th>
+                <th>Setup</th>
+                <th>Server-Side Ads &amp; Sports?</th>
+                <th>Living-Room TVs?</th>
+                <th>100% On-Device?</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>AdShush (Mac today → Windows &amp; TV Box)</strong></td>
-                <td><strong>One device-level on/off switch</strong></td>
-                <td><strong>Yes</strong> (listens to audio stream)</td>
-                <td><strong>Yes</strong> (via upcoming Inline TV Box)</td>
-                <td><strong>Yes</strong> (zero cloud / zero trackers)</td>
+                <td><strong>AdShush (Mac → Windows &amp; TV)</strong></td>
+                <td><strong>One device-level switch</strong></td>
+                <td><strong>Yes</strong> (audio stream)</td>
+                <td><strong>Yes</strong> (inline TV box)</td>
+                <td><strong>Yes</strong> (zero cloud)</td>
               </tr>
               <tr>
                 <td>Browser Extensions (e.g. <a href="https://admute.io/" target="_blank" rel="noopener">AdMute.io</a>)</td>
-                <td>Install &amp; configure per browser / per site</td>
-                <td>Breaks when sites change DOM or stream native apps</td>
-                <td>No (browser tab only)</td>
-                <td>Reads browser page DOM</td>
+                <td>Per browser / per site</td>
+                <td>Breaks on DOM changes</td>
+                <td>No</td>
+                <td>Reads page DOM</td>
               </tr>
               <tr>
-                <td>IR Remote Blasters &amp; DIY (e.g. <a href="https://mrmute.tv/" target="_blank" rel="noopener">Mr. Mute</a>, <a href="https://adbencher.com/" target="_blank" rel="noopener">Ad Bencher</a>)</td>
-                <td>IR line-of-sight placement or DIY scripts</td>
-                <td>Requires specific synced cloud feeds or manual setup</td>
-                <td>Limited to supported feeds / IR line-of-sight</td>
-                <td>Often requires cloud feed sync</td>
+                <td>IR Blasters &amp; DIY (e.g. <a href="https://mrmute.tv/" target="_blank" rel="noopener">Mr. Mute</a>, <a href="https://adbencher.com/" target="_blank" rel="noopener">Ad Bencher</a>)</td>
+                <td>IR line-of-sight or scripts</td>
+                <td>Synced feeds / manual</td>
+                <td>Limited feeds</td>
+                <td>Often cloud-synced</td>
               </tr>
             </tbody>
           </table>
@@ -174,49 +189,54 @@
       </div>
     </section>
 
-    <!-- 3. HOW TODAY'S VERSION WORKS & PERFORMS -->
-    <section id="solution" class="section section-alt">
+    <!-- 3. HOW IT WORKS -->
+    <section id="solution" class="section section-alt parallax-section home-section">
+      <div class="parallax-bg" aria-hidden="true">
+        <span class="parallax-watermark">03</span>
+        <div class="parallax-orb parallax-orb-teal"></div>
+      </div>
       <div class="container">
-        <div class="eyebrow">3. How What We Have Today Works</div>
-        <h2>Protects your show first. Silences ads automatically.</h2>
-        <p class="section-lead">
-          AdShush listens locally to your playback audio pre-mute, confirms commercial breaks before acting, holds quiet
-          across back-to-back ads, and brings sound back in a third of a second when your show resumes.
-        </p>
+        <div class="reveal-header parallax-layer" data-parallax-depth="slow">
+          <div class="eyebrow">3. How What We Have Today Works</div>
+          <h2>Protects your show first. Silences ads automatically.</h2>
+          <p class="section-lead">
+            Listens pre-mute, holds quiet across back-to-back ads, and restores dialogue in a third of a second.
+          </p>
+        </div>
 
         <div class="solution-grid">
-          <div class="solution-points">
+          <div class="solution-points reveal-item parallax-layer" data-parallax-depth="slow" style="--reveal-delay: 80ms;">
             <div class="sol-item">
               <div class="sol-check">✓</div>
               <div>
-                <h3>0.50% False Mute Rate &amp; 97.87% Mute Precision</h3>
-                <p>Built on a strict “Protect Show Audio First” policy—achieving <strong>0.00% false mutes across 6 of 8 test streams</strong>, including pop music and dramatic films.</p>
+                <h3>0.50% False Mute Rate</h3>
+                <p><strong>0.00% false mutes across 6 of 8 test streams</strong>, including pop music and dramas.</p>
               </div>
             </div>
             <div class="sol-item">
               <div class="sol-check">✓</div>
               <div>
-                <h3>0.33-Second Unmute Recovery</h3>
-                <p>Speakers mute downstream while our model keeps listening pre-mute, restoring dialogue almost instantly when the commercial ends.</p>
+                <h3>0.33-Second Unmute</h3>
+                <p>Keeps listening while speakers are muted so dialogue returns immediately.</p>
               </div>
             </div>
             <div class="sol-item">
               <div class="sol-check">✓</div>
               <div>
-                <h3>Hardware-Portable From Day One</h3>
-                <p>The macOS app already runs our tiny, low-memory on-device model—engineered from the start to run smoothly inside future inline living-room TV hardware.</p>
+                <h3>Hardware-Portable Today</h3>
+                <p>Same tiny on-device engine planned for future inline TV hardware.</p>
               </div>
             </div>
             <div class="sol-item">
               <div class="sol-check">✓</div>
               <div>
-                <h3>Always One Click in Control</h3>
-                <p>Click <strong>Force Unmute (15s)</strong> (<code>⌘⇧U</code>) or toggle Pause anytime directly from your menu bar.</p>
+                <h3>Instant Manual Override</h3>
+                <p>Click <strong>Force Unmute (15s)</strong> (<code>⌘⇧U</code>) anytime from the menu bar.</p>
               </div>
             </div>
           </div>
 
-          <div class="telemetry-card" aria-label="How AdShush works during an ad break">
+          <div class="telemetry-card reveal-item parallax-layer" data-parallax-depth="fast" style="--reveal-delay: 180ms;" aria-label="How AdShush works during an ad break">
             <div class="window-bar">
               <div class="window-dots" aria-hidden="true">
                 <span class="wdot"></span><span class="wdot"></span><span class="wdot"></span>
@@ -229,22 +249,22 @@
               <div class="j-row j-teal">
                 <span class="j-dot"></span>
                 <div>
-                  <strong>Your Show Is Playing</strong>
-                  <p>Menu bar reads <em>Listening</em>. Audio plays normally with zero lag.</p>
+                  <strong>Show Playing</strong>
+                  <p>Menu bar reads <em>Listening</em>. Normal audio.</p>
                 </div>
               </div>
               <div class="j-row j-red">
                 <span class="j-dot"></span>
                 <div>
-                  <strong>Commercial Break Starts → Speakers Silenced</strong>
-                  <p>Within ~2–2.8 seconds, speakers mute cleanly across back-to-back ads.</p>
+                  <strong>Ad Break → Speakers Silenced</strong>
+                  <p>Mutes cleanly across back-to-back commercials.</p>
                 </div>
               </div>
               <div class="j-row j-teal">
                 <span class="j-dot"></span>
                 <div>
-                  <strong>Your Show Resumes → Sound Back in 0.33s</strong>
-                  <p>Audio restores immediately so you never miss the opening line.</p>
+                  <strong>Show Returns → Back in 0.33s</strong>
+                  <p>Sound restores before you miss the opening line.</p>
                 </div>
               </div>
             </div>
@@ -276,12 +296,12 @@
           </div>
         </div>
 
-        <div class="callout-bar">
-          <span>Ready to try AdShush on your Mac today or follow the Windows &amp; TV Hardware roadmap?</span>
+        <div class="callout-bar reveal-item" style="--reveal-delay: 240ms;">
+          <span>Try AdShush on your Mac today or follow the Windows &amp; TV Hardware roadmap.</span>
           <span>
             <a class="btn btn-primary" href="download.html" style="padding: 9px 16px; font-size: 0.9rem;">Get AdShush →</a>
             &nbsp;
-            <a class="btn btn-secondary" href="about.html" style="padding: 9px 16px; font-size: 0.9rem;">Read Our Hardware Mission</a>
+            <a class="btn btn-secondary" href="about.html" style="padding: 9px 16px; font-size: 0.9rem;">Hardware Mission</a>
           </span>
         </div>
       </div>
@@ -299,5 +319,7 @@
       </span>
     </div>
   </footer>
+
+  <script src="scroll-fx.js" defer></script>
 </body>
 </html>
