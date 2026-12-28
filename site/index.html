@@ -56,8 +56,8 @@
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Get AdShush
           </a>
-          <a class="btn btn-secondary" href="scorecard.html">
-            See Model Scorecard →
+          <a class="btn btn-secondary" href="#solution">
+            Watch Live Demo ↓
           </a>
         </div>
         <p class="meta-note">
@@ -204,95 +204,49 @@
           </p>
         </div>
 
-        <div class="solution-grid">
-          <div class="solution-points reveal-item parallax-layer" data-parallax-depth="slow" style="--reveal-delay: 80ms;">
-            <div class="sol-item">
-              <div class="sol-check">✓</div>
-              <div>
-                <h3>0.50% False Mute Rate</h3>
-                <p><strong>0.00% false mutes across 6 of 8 test streams</strong>, including pop music and dramas.</p>
-              </div>
+        <div id="live-demo" class="demo-stage reveal-item parallax-layer" data-parallax-depth="fast" style="--reveal-delay: 80ms;">
+          <div class="demo-stage-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="wdot"></span><span class="wdot"></span><span class="wdot"></span>
             </div>
-            <div class="sol-item">
-              <div class="sol-check">✓</div>
-              <div>
-                <h3>0.33-Second Unmute</h3>
-                <p>Keeps listening while speakers are muted so dialogue returns immediately.</p>
-              </div>
-            </div>
-            <div class="sol-item">
-              <div class="sol-check">✓</div>
-              <div>
-                <h3>Hardware-Portable Today</h3>
-                <p>Same tiny on-device engine planned for future inline TV hardware.</p>
-              </div>
-            </div>
-            <div class="sol-item">
-              <div class="sol-check">✓</div>
-              <div>
-                <h3>Instant Manual Override</h3>
-                <p>Click <strong>Force Unmute (15s)</strong> (<code>⌘⇧U</code>) anytime from the menu bar.</p>
-              </div>
-            </div>
+            <div class="window-title">AdShush Live Console Demo — Real-Time Commercial % &amp; Auto-Mute</div>
+            <button type="button" id="demo-toggle-btn" class="demo-control-btn" aria-label="Pause demo video">Pause</button>
           </div>
+          <div class="demo-video-wrap">
+            <video
+              id="adshush-demo-video"
+              class="demo-video"
+              src="demo.mp4"
+              poster="demo-poster.png"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="auto"
+              aria-label="Animated demo of the AdShush console detecting commercials, enacting mute, holding across back-to-back ads, and unmuting in 0.33 seconds"
+            ></video>
+          </div>
+          <p class="demo-caption">
+            Autoplaying console simulation: watch commercial % climb past the 78% gate, speaker mute enact, hold across Ad 1 → Ad 2, and unmute in <strong>0.33s</strong>.
+          </p>
+        </div>
 
-          <div class="telemetry-card reveal-item parallax-layer" data-parallax-depth="fast" style="--reveal-delay: 180ms;" aria-label="How AdShush works during an ad break">
-            <div class="window-bar">
-              <div class="window-dots" aria-hidden="true">
-                <span class="wdot"></span><span class="wdot"></span><span class="wdot"></span>
-              </div>
-              <div class="window-title">AdShush Live Audio Monitor</div>
-              <div class="status-badge">Hands-Free</div>
-            </div>
-
-            <div class="journey-steps">
-              <div class="j-row j-teal">
-                <span class="j-dot"></span>
-                <div>
-                  <strong>Show Playing</strong>
-                  <p>Menu bar reads <em>Listening</em>. Normal audio.</p>
-                </div>
-              </div>
-              <div class="j-row j-red">
-                <span class="j-dot"></span>
-                <div>
-                  <strong>Ad Break → Speakers Silenced</strong>
-                  <p>Mutes cleanly across back-to-back commercials.</p>
-                </div>
-              </div>
-              <div class="j-row j-teal">
-                <span class="j-dot"></span>
-                <div>
-                  <strong>Show Returns → Back in 0.33s</strong>
-                  <p>Sound restores before you miss the opening line.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="sparkline-wrap">
-              <div class="sparkline-header">
-                <span>On-Device Commercial Confidence</span>
-                <span class="mono">0.09% Mac CPU</span>
-              </div>
-              <svg viewBox="0 0 560 135" class="sparkline-svg" role="img" aria-label="Commercial probability sparkline">
-                <rect x="175" y="0" width="225" height="135" fill="rgba(184, 58, 45, 0.22)" />
-                <line x1="0" y1="40" x2="560" y2="40" stroke="#E06D58" stroke-opacity="0.8" stroke-dasharray="5,4" />
-                <text x="8" y="34" fill="#E8DDCB" font-size="10" font-family="monospace">Mute Onset Threshold</text>
-                <line x1="0" y1="88" x2="560" y2="88" stroke="#6DC3B6" stroke-opacity="0.8" stroke-dasharray="5,4" />
-                <text x="8" y="101" fill="#CDB380" font-size="10" font-family="monospace">Unmute Return (20%)</text>
-                <polyline
-                  fill="none"
-                  stroke="#E8DDCB"
-                  stroke-width="2.6"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                  points="0,114 24,110 48,118 72,108 96,113 120,116 144,108 164,56 180,20 204,14 228,18 252,13 276,24 300,14 324,17 348,12 372,19 392,80 408,108 432,115 456,112 480,118 504,110 528,114 560,113"
-                />
-                <text x="48" y="20" fill="#CDB380" font-size="11">Show Audible</text>
-                <text x="230" y="20" fill="#E06D58" font-weight="600" font-size="11">Commercials Shushed</text>
-                <text x="428" y="20" fill="#6DC3B6" font-weight="600" font-size="11">Show Back (0.33s)</text>
-              </svg>
-            </div>
+        <div class="demo-metrics-row reveal-item" style="--reveal-delay: 180ms;">
+          <div class="demo-metric-chip">
+            <strong>0.50% False Mute Rate</strong>
+            <span>0.00% on 6 of 8 test streams</span>
+          </div>
+          <div class="demo-metric-chip">
+            <strong>0.33s Unmute</strong>
+            <span>Pre-mute listening restores dialogue fast</span>
+          </div>
+          <div class="demo-metric-chip">
+            <strong>Hardware-Portable</strong>
+            <span>Same engine built for future TV box</span>
+          </div>
+          <div class="demo-metric-chip">
+            <strong>Instant Override</strong>
+            <span>Force Unmute (15s) via <code>⌘⇧U</code></span>
           </div>
         </div>
 

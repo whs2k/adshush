@@ -156,4 +156,52 @@
 
   revealAlreadyPassed();
   updateParallax();
+
+  // Ensure demo video reliably autoplays muted inline when visible.
+  var demoVideo = document.getElementById("adshush-demo-video");
+  var demoBtn = document.getElementById("demo-toggle-btn");
+  if (demoVideo) {
+    demoVideo.muted = true;
+    demoVideo.defaultMuted = true;
+    demoVideo.playsInline = true;
+
+    function tryPlayDemo() {
+      var p = demoVideo.play();
+      if (p && typeof p.catch === "function") {
+        p.catch(function () {});
+      }
+    }
+
+    tryPlayDemo();
+
+    if ("IntersectionObserver" in window) {
+      var videoObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting && !demoVideo.dataset.userPaused) {
+              tryPlayDemo();
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+      videoObserver.observe(demoVideo);
+    }
+
+    if (demoBtn) {
+      demoBtn.addEventListener("click", function () {
+        if (demoVideo.paused) {
+          delete demoVideo.dataset.userPaused;
+          tryPlayDemo();
+          demoBtn.textContent = "Pause";
+          demoBtn.setAttribute("aria-label", "Pause demo video");
+        } else {
+          demoVideo.dataset.userPaused = "1";
+          demoVideo.pause();
+          demoBtn.textContent = "Play";
+          demoBtn.setAttribute("aria-label", "Play demo video");
+        }
+      });
+    }
+  }
 })();
