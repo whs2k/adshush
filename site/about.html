@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About AdShush — Mission, TV Hardware Roadmap &amp; Credits</title>
+  <meta name="description" content="Why we started with free Mac and Windows apps to build an inline commercial-muting hardware box for real living-room TVs, plus prior approaches and design credits." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="favicon.svg" alt="" class="brand-mark" width="32" height="32" />
+        <span class="brand-name">AdShush</span>
+        <span class="brand-tag">Desktop &amp; TV</span>
+      </a>
+      <div class="nav-right">
+        <nav class="nav-tabs" aria-label="Primary">
+          <a href="index.html">Overview</a>
+          <a href="download.html">Get AdShush</a>
+          <a href="scorecard.html">Performance &amp; Tech</a>
+          <a href="about.html" class="active-link">About Us</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom: 40px;">
+      <div class="container">
+        <div class="eyebrow">About AdShush</div>
+        <h1>Built to silence commercials on real living-room TVs—starting on desktop today.</h1>
+        <p class="section-lead" style="margin-bottom: 8px;">
+          Our ultimate goal is a simple, plug-and-play inline box that sits behind your TV and mutes loud commercial
+          breaks automatically. Our desktop apps are <strong>Version 1</strong>—proving and perfecting the on-device
+          machine learning engine in the real world before mass-manufacturing hardware.
+        </p>
+      </div>
+    </section>
+
+    <!-- 1. THE 3-PHASE MASTER PLAN (DESKTOP -> PI -> CROWDFUNDED HARDWARE) -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="eyebrow">The Master Plan</div>
+        <h2>How we get from a free Mac app to a real TV hardware box.</h2>
+        <p class="section-lead">
+          Hardware manufacturing is expensive—so we de-risked the hardest part (accurate, tiny, low-false-mute audio ML)
+          in software first, under strict embedded memory limits from Day 1.
+        </p>
+
+        <div class="roadmap-timeline">
+          <div class="card">
+            <span class="status-pill pill-live" style="margin-bottom: 12px;">Phase 1 • Live Today</span>
+            <h3>Prove the ML on Desktop (Mac → Windows)</h3>
+            <p>
+              Ship a free, zero-driver macOS app (with Windows coming next) running our compact on-device audio engine.
+              Build real-world adoption and live verified download traction while hardening accuracy across YouTube,
+              Netflix, Hulu, and live sports.
+            </p>
+          </div>
+          <div class="card">
+            <span class="status-pill pill-soon" style="margin-bottom: 12px;">Phase 2 • Next Milestone</span>
+            <h3>Working Raspberry Pi Inline TV Prototype</h3>
+            <p>
+              Deploy the exact same compact audio engine onto a Raspberry Pi inline unit connected between an Apple TV /
+              Roku and a living-room TV—proving live HDMI/audio pass-through muting with zero retraining.
+            </p>
+          </div>
+          <div class="card">
+            <span class="status-pill pill-goal" style="margin-bottom: 12px;">Phase 3 • Crowdfunding</span>
+            <h3>GoFundMe for Mass Hardware Production</h3>
+            <p>
+              With verified desktop users proving the ML works and a working Raspberry Pi prototype on a real TV, launch
+              a community campaign to fund custom PCB design, enclosure tooling, HDMI/audio connectors, and production.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HOW PEOPLE HAVE TRIED TO SOLVE THIS IN THE PAST -->
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow">Landscape &amp; Prior Attempts</div>
+        <h2>How others have tried to mute commercials—and what’s still missing.</h2>
+        <p class="section-lead">
+          People have hated loud commercials for decades, and several clever projects have tried to tackle the problem.
+          Each taught us something valuable—and highlighted the gap AdShush is built to close:
+        </p>
+
+        <div class="cards-3">
+          <div class="card">
+            <h3>Browser Tab Muters</h3>
+            <p>
+              Tools like <a href="https://admute.io/" target="_blank" rel="noopener">AdMute.io</a> inspect browser tabs
+              to detect ad overlays and mute playback. They work only inside supported web browsers, must be installed
+              and configured per browser/site, and cannot protect native apps or living-room TVs.
+            </p>
+          </div>
+          <div class="card">
+            <h3>DIY &amp; Stream Workarounds</h3>
+            <p>
+              Projects and communities around tools like <a href="https://adbencher.com/" target="_blank" rel="noopener">Ad Bencher</a>
+              explore custom scripts, sports-break triggers, and DIY setups. They prove strong viewer demand, yet require
+              tinkering rather than a simple, reliable “turn on / turn off at the device level” switch.
+            </p>
+          </div>
+          <div class="card">
+            <h3>IR Remote Blasters</h3>
+            <p>
+              Hardware gadgets like <a href="https://mrmute.tv/" target="_blank" rel="noopener">Mr. Mute</a> aim an
+              infrared remote blaster at your TV and rely on cloud-synced live-stream feeds. There is still no simple,
+              100% offline inline hardware pass-through that works on any HDMI/audio stream without IR line-of-sight.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BETA FEEDBACK & DESIGN CREDITS -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="eyebrow">Community &amp; Credits</div>
+        <h2>Beta Hub &amp; Creative Attribution</h2>
+        <p class="section-lead">
+          AdShush is developed by William Solomon with public beta downloads hosted on GitHub Releases, and proudly
+          credits the communities whose craft inspired our visual identity.
+        </p>
+
+        <div class="cards-3">
+          <div class="card">
+            <h3>Downloads &amp; Beta Feedback</h3>
+            <p>
+              Grab the latest compiled <strong>macOS beta installer</strong>, track release notes, or report false mutes
+              and missed commercials directly through GitHub Issues.
+            </p>
+            <p style="margin-top: 12px;">
+              <a href="https://github.com/whs2k/adshush" target="_blank" rel="noopener"><strong>github.com/whs2k/adshush →</strong></a>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Color Palette — COLOURlovers</h3>
+            <p>
+              Our editorial color scheme is adapted from GlueStudio’s iconic All-Time Most Loved palette
+              <a href="https://www.colourlovers.com/palette/292482/Terra" target="_blank" rel="noopener"><strong>“Terra?”</strong></a>
+              on <a href="https://www.colourlovers.com/palettes" target="_blank" rel="noopener">COLOURlovers</a>.
+            </p>
+            <div class="swatch-row" aria-label="Terra palette color swatches">
+              <span class="swatch-chip"><span class="swatch-dot" style="background:#E8DDCB;"></span>#E8DDCB</span>
+              <span class="swatch-chip"><span class="swatch-dot" style="background:#CDB380;"></span>#CDB380</span>
+              <span class="swatch-chip"><span class="swatch-dot" style="background:#036564;"></span>#036564</span>
+              <span class="swatch-chip"><span class="swatch-dot" style="background:#033649;"></span>#033649</span>
+              <span class="swatch-chip"><span class="swatch-dot" style="background:#031634;"></span>#031634</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Logo Inspiration — The Noun Project</h3>
+            <p>
+              Our custom geometric muted-megaphone vector mark and browser tab icon were inspired by the
+              <a href="https://thenounproject.com/browse/icons/term/mute-megaphone/" target="_blank" rel="noopener"><strong>Mute Megaphone</strong></a>
+              icon collection on <a href="https://thenounproject.com/" target="_blank" rel="noopener">The Noun Project</a>.
+            </p>
+            <p style="margin-top: 12px;">
+              <a href="https://thenounproject.com/browse/icons/term/mute-megaphone/" target="_blank" rel="noopener">Explore Mute Megaphone on Noun Project →</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="cta-row" style="margin-top: 28px;">
+          <a class="btn btn-primary" href="download.html">Get AdShush &amp; View Live Downloads →</a>
+          <a class="btn btn-secondary" href="scorecard.html">Inspect Model Scorecard</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 William Solomon • All Rights Reserved</span>
+      <span>
+        <a href="index.html">Overview</a> •
+        <a href="download.html">Get AdShush</a> •
+        <a href="scorecard.html">Performance &amp; Tech</a> •
+        <a href="https://github.com/whs2k/adshush">GitHub</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

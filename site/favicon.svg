@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AdShush Muted Megaphone Logo">
+  <!-- Deep Prussian Petrol tile with warm brass hairline -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#033649" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="13.25" fill="none" stroke="#CDB380" stroke-width="1.5" stroke-opacity="0.45" />
+
+  <!-- Megaphone handle -->
+  <path d="M19 35 L23.5 47.5 C24 48.8 25.4 49.4 26.7 48.9 L28.5 48.2 C29.7 47.7 30.3 46.4 29.8 45.2 L25.5 35 Z" fill="#CDB380" />
+
+  <!-- Megaphone body in Warm Parchment Linen -->
+  <path d="M13 26.5 C13 25.1 14.1 24 15.5 24 L25 24 L41 15.5 C42.3 14.8 44 15.7 44 17.2 L44 42.8 C44 44.3 42.3 45.2 41 44.5 L25 36 L15.5 36 C14.1 36 13 34.9 13 33.5 Z" fill="#E8DDCB" />
+
+  <!-- Bell rim highlight -->
+  <rect x="41.5" y="15.5" width="3.5" height="29" rx="1.75" fill="#CDB380" />
+
+  <!-- Silenced sound-wave stubs -->
+  <path d="M49 23.5 C51.6 26.4 51.6 33.6 49 36.5" fill="none" stroke="#CDB380" stroke-width="2.6" stroke-linecap="round" opacity="0.7" />
+  <path d="M53.5 19.5 C57.2 24.2 57.2 35.8 53.5 40.5" fill="none" stroke="#CDB380" stroke-width="2.4" stroke-linecap="round" opacity="0.42" />
+
+  <!-- Diagonal silence slash with Prussian knockout -->
+  <line x1="13" y1="13" x2="51" y2="51" stroke="#033649" stroke-width="9" stroke-linecap="round" />
+  <line x1="13" y1="13" x2="51" y2="51" stroke="#C84B31" stroke-width="4.8" stroke-linecap="round" />
+</svg>
