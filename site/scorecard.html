@@ -35,8 +35,10 @@
         <div class="eyebrow">Performance Scorecard &amp; Under the Hood</div>
         <h1>How AdShush performs today—and how one engine powers Mac, Windows &amp; TV.</h1>
         <p class="section-lead" style="margin-bottom: 10px;">
-          Every AdShush model is evaluated on an untouched, source-isolated benchmark (<strong>148 unseen audio clips</strong>
-          + <strong>8 continuous multi-minute streaming sessions</strong> totaling 15.7 minutes) before release.
+          Every AdShush release builds upon <strong>open-source audio foundation models</strong>—adapting Google’s open-source
+          <a href="https://github.com/tensorflow/models/tree/master/research/audioset/yamnet" target="_blank" rel="noopener"><strong>YAMNet</strong></a>
+          acoustic classifier (<a href="https://arxiv.org/abs/1609.09430" target="_blank" rel="noopener">Hershey et al., AudioSet CNN paper</a>)
+          and the <a href="https://arxiv.org/abs/1704.04861" target="_blank" rel="noopener"><strong>MobileNet</strong> depthwise-separable CNN architecture</a>—and is tested on an untouched benchmark (<strong>148 unseen audio clips</strong> + <strong>8 continuous streaming sessions</strong> totaling 15.7 minutes).
         </p>
       </div>
     </section>
@@ -51,7 +53,7 @@
           <div class="exp-box exp-good">
             <h3>Where AdShush Shines Today (8/8 MVP Gates Passed)</h3>
             <ul>
-              <li><strong>Ultra-low false mutes (0.50% False Mute Rate, 97.87% Mute Precision):</strong> Built to protect your show first—<strong>0.00% false mutes across 6 of 8 test streams</strong>, including pop music and movie scenes.</li>
+              <li><strong>Ultra-high precision default (98.98% Mute Precision, 0.21% False Mute Rate):</strong> Out-of-the-box app settings protect your show above all else—<strong>0.00% false mutes across 7 of 8 test streams</strong>, including movies, dramas, pop music, podcasts, and live sports (plus a 97.87% / 0.50% FMR fast-catch preset in <em>More Controls</em>).</li>
               <li><strong>Instant unmuting (0.33s median):</strong> Restores audio in a third of a second when dialogue or commentary returns.</li>
               <li><strong>Strong commercial coverage (2.81s onset, 58.3%–93.1%):</strong> Silences up to <strong>89.5%–93.1%</strong> of dialogue and music-show commercial pods.</li>
               <li><strong>Near-zero overhead:</strong> Uses just <strong>0.09% CPU</strong> on Apple Silicon (<code>0.42 ms</code> per hop).</li>
@@ -257,9 +259,9 @@
             <thead>
               <tr>
                 <th>Layer</th>
-                <th>macOS App (Available Today)</th>
-                <th>Windows App (Coming Soon)</th>
-                <th>Inline TV Box (Ultimate Goal)</th>
+                <th>macOS App (Live Today)</th>
+                <th>Windows App (April 1, 2027)</th>
+                <th>Inline TV Box (Breadboard May 5 • First 100 Aug 21, 2027)</th>
                 <th>Shared?</th>
               </tr>
             </thead>
@@ -279,10 +281,10 @@
                 <td><strong>100% Identical</strong></td>
               </tr>
               <tr>
-                <td><strong>Commercial Detection</strong></td>
-                <td>Compact on-device neural engine</td>
-                <td>Identical on-device engine</td>
-                <td>Identical embedded engine</td>
+                <td><strong>Open-Source ML Foundation</strong></td>
+                <td>Adapted from <a href="https://arxiv.org/abs/1609.09430" target="_blank" rel="noopener">YAMNet / AudioSet</a> &amp; <a href="https://arxiv.org/abs/1704.04861" target="_blank" rel="noopener">MobileNet</a></td>
+                <td>Identical open-source-derived model</td>
+                <td>Identical embedded model</td>
                 <td><strong>100% Identical</strong></td>
               </tr>
               <tr>
@@ -304,10 +306,11 @@
         </div>
 
         <div class="callout-bar">
-          <span>Questions, bug reports, or false-mute feedback during the macOS beta?</span>
+          <span>Read the peer-reviewed open-source model papers behind our audio architecture:</span>
           <span>
-            <a href="https://github.com/whs2k/adshush/issues" target="_blank" rel="noopener">Submit Beta Feedback on GitHub Issues →</a> &nbsp;•&nbsp;
-            <a href="https://github.com/whs2k/adshush/releases/latest" target="_blank" rel="noopener">Latest Release Downloads →</a>
+            <a href="https://arxiv.org/abs/1609.09430" target="_blank" rel="noopener">AudioSet CNN Architecture Paper (arXiv:1609.09430) →</a> &nbsp;•&nbsp;
+            <a href="https://arxiv.org/abs/1704.04861" target="_blank" rel="noopener">MobileNet Architecture Paper (arXiv:1704.04861) →</a> &nbsp;•&nbsp;
+            <a href="https://github.com/tensorflow/models/tree/master/research/audioset/yamnet" target="_blank" rel="noopener">Open-Source YAMNet →</a>
           </span>
         </div>
 
